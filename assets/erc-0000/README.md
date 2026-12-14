@@ -74,8 +74,8 @@ The leaf ranges, the VRF interval and the root were checked with an independent 
 ERC's text alone. That implementation is not part of these vectors. Its check covered the key root of all four
 caches, the VRF roots of the two VRF keys, the surrogates and both VRF proofs.
 
-The generator of this key is not yet in tlxmss. It uses tlxmss's dealer at commit `e2d7368`, with
-`lean_vrf::VrfKey::pruned` for the VRF tree, and wrote these bytes twice, identically.
+Its generator is `src/erc_vectors.rs` in tlxmss, like the others. It uses tlxmss's dealer, with
+`lean_vrf::VrfKey::pruned` for the VRF tree, and writes these bytes identically on every run.
 
 ## Proposed: SSZ root of each cache
 
