@@ -81,7 +81,9 @@ The generator of this key is not yet in tlxmss. It uses tlxmss's dealer at commi
 
 These are values for the ERC's proposed `cache.hash_tree_root`: the SSZ `hash_tree_root` of `Cache`, with the leaf
 list limit `2**32`. They are not in the keystores. The header root and the root of the first leaf record were also
-computed by tlxmss's `Header::hash_tree_root` and `key_hash_tree_root`, which agree.
+computed by tlxmss's `Header::hash_tree_root` and `key_hash_tree_root`, which agree. Each whole-cache root was
+computed twice, by a hand-written implementation and by the `remerkleable` SSZ library with the ERC's container
+definitions, which also re-encodes each file byte for byte.
 
 | Cache | `hash_tree_root` | header root | first leaf record root |
 | --- | --- | --- | --- |
