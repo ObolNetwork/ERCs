@@ -75,8 +75,8 @@ ERC's text alone. That implementation is not part of these vectors. Its check co
 caches, the VRF roots of the two VRF keys, the surrogates and both VRF proofs. That check was of the bindings-v0.23.0 vectors and has
 not been repeated for these.
 
-The generator of this key is `sparse_vectors` in tlxmss's `src/erc_vectors.rs`. It uses tlxmss's dealer, with
-`lean_vrf::VrfKey::pruned` for the VRF tree.
+Its generator is `src/erc_vectors.rs` in tlxmss, like the others. It uses tlxmss's dealer, with
+`lean_vrf::VrfKey::pruned` for the VRF tree, and writes these bytes identically on every run.
 
 ## Proposed: SSZ root of each cache
 
