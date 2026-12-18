@@ -50,13 +50,13 @@ jobs:
           PR_NUMBER: ${{ github.event.issue.number }}
       
       - name: Check File Existence
-        uses: andstor/file-existence-action@20b4d2e596410855db8f9ca21e96fbe18e12930b
+        uses: andstor/file-existence-action@v2.0.0
         id: check_pr_number_exists
         with:
           files: pr-number.txt
 
       - name: Save PR Number
-        uses: actions/upload-artifact@65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08
+        uses: actions/upload-artifact@v4.6.0
         if: steps.check_pr_number_exists.outputs.files_exists == 'true'
         with:
           name: pr-number
